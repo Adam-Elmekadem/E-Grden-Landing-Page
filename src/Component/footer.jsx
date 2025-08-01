@@ -14,15 +14,15 @@ export default function Footer() {
                     <div className="flex flex-col sm:flex-row items-center gap-4">
                         <div className="flex items-center gap-2">
                             <FaPhone className="w-5 h-5 text-gray-800" />
-                            <span className="text-sm">+1 234 567 890</span>
+                            <span className="text-sm">+212 6 18 98 10 78</span>
                         </div>
                         <div className="flex items-center gap-2">
                             <FaEnvelope className="w-5 h-5 text-gray-800" />
-                            <span className="text-sm">info@eshop.com</span>
+                            <span className="text-sm">adamelmekadem61@gmail.com</span>
                         </div>
                         <div className="flex items-center gap-2">
                             <FaMapMarkerAlt className="w-5 h-5 text-gray-800" />
-                            <span className="text-sm">123 Green St, City, Country</span>
+                            <span className="text-sm">Sidi Moussa, Salé, Morocco</span>
                         </div>
                     </div>
                 </div>

@@ -1,9 +1,11 @@
 import React from 'react';
 import { FaPhone, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 
+import sunFlower from '../assets/sunfolwer.png';
+
 export default function ContactSection() {
   return (
-    <section className="min-h-[60vh] flex flex-col justify-center items-center bg-gradient-to-br from-green-700 via-green-800 to-green-900 text-white py-12 px-4">
+    <section id="contact" className=" relative min-h-[100vh] flex flex-col justify-center items-center bg-gradient-to-br from-green-700 via-green-800 to-green-900 text-white py-12 px-4">
       <h2 className="text-3xl sm:text-4xl font-bold mb-6 tracking-tight">Contact Us</h2>
       <div className="flex flex-col sm:flex-row gap-8 mb-8 w-full max-w-3xl justify-center items-center">
         <div className="flex flex-col items-center gap-2">
@@ -31,6 +33,11 @@ export default function ContactSection() {
         </div>
         <button type="submit" className="bg-green-700 text-white px-6 py-2 rounded-md hover:bg-green-600 transition-all duration-300 font-semibold shadow">Send Message</button>
       </form>
+
+      {/* Sunflower image at the bottom center, always fully visible */}
+      <div className="hidden sm:block absolute bottom-0 right-10 w-full mt-8 pointer-events-none">
+        <img src={sunFlower} alt="Sunflower" className="w-100 h-100 object-contain " />
+      </div>
     </section>
   );
 }

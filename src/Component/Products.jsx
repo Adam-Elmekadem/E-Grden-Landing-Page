@@ -6,8 +6,10 @@ import Plant3 from '../assets/plant3.jpg'
 import Plant4 from '../assets/plant4.jpg'
 import Plant5 from '../assets/plant5.jpg'
 import Plant6 from '../assets/pack-Plant.jpg'
+
 import { useContext } from 'react';
 import CartContext from './context/context'
+
 export default function Products() {
 
     const { cartItems, setCartItems } = useContext(CartContext);
